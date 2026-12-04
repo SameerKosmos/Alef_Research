@@ -58,8 +58,8 @@ export default function HomeHero() {
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
         </p>
         <p>
-          We show how humanity should not become limited to what was and what is but look at what can be. 
-          Another world is possible... a unified human techno-social utopia spread across the timeless and infinite kosmos.
+          Our techno-social systems show that beyond what is, is what can be, what should be, 
+          towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
