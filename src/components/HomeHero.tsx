@@ -38,13 +38,16 @@ export default function HomeHero() {
           to what can be, what should be.
         </p>
         <p>
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+        </p>
+        <p>
           Technologically, we are removing the need for electricity to power machines... 
-          and we are creating new sciences like our wearable computer driven by sound... 
+          and we are creating new sciences like our wearable computer largely driven by sound... 
           or use old sciences like airships to ascend and descend worlds... 
-          or new sciences like bio-mimicry and bio innovation... 
-          or new sciences like living in self-sufficient and self-propelled asteroid cities 
+          or using sciences like bio-mimicry and bio innovation... 
+          or creating new sciences like humans living in self-sufficient and self-propelled asteroid cities 
           which can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto. 
-          Many such things.
+          Such things.
         </p>
         <p>
           Techno-socially, our systems will use simplified engineering, gentleness, beauty, circular production, 
@@ -52,13 +55,13 @@ export default function HomeHero() {
           the Worker Cooperative way to socially organize humans in the kosmos.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
-        </p>
-        <p>
           Also techno-socially, our systems will have natural values like abolishing feudalism, tax ( including money ),
           profit, class system, competition, tribalism and personal vehicles.
         </p>
-         <p>
+        <p>
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+        </p>
+        <p>
           We present the way towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
