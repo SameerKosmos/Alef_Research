@@ -38,6 +38,10 @@ export default function HomeHero() {
           live and travel in the kosmos, in a simple, natural, intellectual and harmonious way.
         </p>
         <p>
+          Any human from any Earthen society should be able to get to the kosmos and live in the kosmos 
+          without that human spending a single rupee or be of privileged classes. 
+        </p>
+        <p>
           Towards this, we are re-building most human techno-social systems using simple ideas... some ideas old, some ours. 
           Our approach is to look beyond what is, to what can be, what should be.
         </p>
@@ -55,16 +59,19 @@ export default function HomeHero() {
           Such things.
         </p>
         <p>
-          Our radical techno-social approaches are simplified engineering, gentleness, beauty, circular production, 
-          decentralized production, easy manufacture in massive numbers anywhere on Earth and anywhere in the kosmos, 
-          the Worker Cooperative way to socially organize humans in the kosmos, and our systems having natural values like 
-          abolishing feudalism, tax ( including money ), profit, class system, competition, tribalism and personal vehicles.
+          Our techno systems will be producible with simplified engineering, gentleness, beauty, circular production, 
+          decentralized production, easy manufacture in massive numbers anywhere on Earth and anywhere in the kosmos. 
+        </p>
+        <p>
+          Our social systems for the kosmos include the Worker Cooperative way to socially organize humans in the kosmos and
+          forwarding of natural values like abolishing feudalism, tax ( including money ), profit, 
+          class system, competition, tribalism and personal vehicles.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          We present the simple ways towards a unified human utopia spread across the timeless and infinite kosmos.
+          We are designing the simple ways towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
