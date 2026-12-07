@@ -42,7 +42,7 @@ export default function HomeHero() {
           without that human spending a single rupee or be of privileged classes. 
         </p>
         <p>
-          Towards this, we are re-building most human techno-social systems using simple ideas... some ideas old, some ours. 
+          Towards this, we are re-building human techno-social systems using simple ideas... some ideas old, some ours. 
           Our approach is to look beyond what is, to what can be, what should be.
         </p>
         <p>
@@ -51,8 +51,8 @@ export default function HomeHero() {
         <p>
           Our radical techno ideas include designing machines none of which need electricity... 
           like our wearable computer called Dune Buk which is largely driven by sound... 
-          like our airship called Zarra-A for use in ascending and descending worlds... 
-          or using bio-mimicry and bio innovation including for our kosmos suit ( space suit ) we call as Stillsuit... 
+          or our airship called Zarra-A for use in ascending and descending worlds... 
+          or our kosmos suit ( space suit ) called Stillsuit which will use biological elements... 
           or hollowing out suitable asteroids so that humans can use them as self-sufficient and 
           self-propelled asteroid cities we call as Zarra-C, 
           which can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto. 
@@ -63,9 +63,9 @@ export default function HomeHero() {
           decentralized production, easy manufacture in massive numbers anywhere on Earth and anywhere in the kosmos. 
         </p>
         <p>
-          Our social systems for the kosmos include the Worker Cooperative way to socially organize humans in the kosmos and
-          forwarding of natural values like abolishing feudalism, tax ( including money ), profit, 
-          class system, competition, tribalism and personal vehicles.
+          Our radical social systems for the kosmos include the equality-based Worker Cooperative way to socially organize
+          humans in the kosmos and forwarding of other natural values like abolishing feudalism, tax ( including money ),
+          profit, class system, competition, tribalism and personal vehicles.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
