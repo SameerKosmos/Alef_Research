@@ -39,7 +39,7 @@ export default function HomeHero() {
         </p>
         <p>
           Any human from any Earthen society should be able to get to the kosmos and live in the kosmos 
-          without that human spending a single rupee or be of privileged classes. Democracy applied.
+          without that human spending a single rupee or be of privileged classes.
         </p>
         <p>
           Towards this we are re-building human techno-social systems using simple ideas... some ideas old, some ours. 
@@ -70,7 +70,7 @@ export default function HomeHero() {
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          We are designing the simple ways towards a unified human utopia spread across the timeless and infinite kosmos.
+          We are designing these simple ways towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
