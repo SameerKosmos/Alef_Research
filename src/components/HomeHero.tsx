@@ -39,11 +39,10 @@ export default function HomeHero() {
         </p>
         <p>
           Any human from any Earthen society should be able to get to the kosmos and live in the kosmos 
-          without that human spending a single rupee or be of privileged classes. 
+          without that human spending a single rupee or be of privileged classes. Democracy applied.
         </p>
         <p>
-          Towards this, we are re-building human techno-social systems using simple ideas... some ideas old, some ours. 
-          Our approach is to look beyond what is, to what can be, what should be.
+          Towards this we are re-building human techno-social systems using simple ideas... some ideas old, some ours. 
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -53,14 +52,14 @@ export default function HomeHero() {
           like our wearable computer called Dune Buk which is largely driven by sound... 
           or our airship called Zarra-A for use in ascending and descending worlds... 
           or our kosmos suit ( space suit ) called Stillsuit which will use biological elements... 
-          or hollowing out suitable asteroids so that humans can use them as self-sufficient and 
-          self-propelled asteroid cities we call as Zarra-C, 
+          or converting suitable asteroids as self-sufficient and self-propelled underground human cities we call as Zarra-C, 
           which can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto. 
           Such things.
         </p>
         <p>
           Our techno systems will be producible with simplified engineering, gentleness, beauty, circular production, 
-          decentralized production, easy manufacture in massive numbers anywhere on Earth and anywhere in the kosmos. 
+          bio-mimicry, biological innovation and decentralized production in massive numbers anywhere on Earth and 
+          anywhere in the kosmos. 
         </p>
         <p>
           Our radical social systems for the kosmos include the equality-based Worker Cooperative way to socially organize
