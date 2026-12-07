@@ -34,35 +34,37 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are re-building most human techno-social systems from scratch. Our approaches look beyond what is, 
-          to what can be, what should be.
+          We are designing all techno-social systems required for humans to reach the kosmos ( space ) and 
+          live and travel in the kosmos, in a simple, natural, intellectual and harmonious way.
+        </p>
+        <p>
+          Towards this, we are re-building most human techno-social systems using simple ideas... some ideas old, some ours. 
+          Our approach is to look beyond what is, to what can be, what should be.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          Technologically, we are removing the need for electricity to power machines... 
-          and we are creating new sciences like our wearable computer largely driven by sound... 
-          or use old sciences like airships to ascend and descend worlds... 
-          or using old and new sciences like bio-mimicry and bio innovation... 
-          or creating new sciences like humans living in self-sufficient and self-propelled asteroid cities 
+          Our radical techno ideas include designing machines none of which need electricity... 
+          like our wearable computer called Dune Buk which is largely driven by sound... 
+          like our airship called Zarra-A for use in ascending and descending worlds... 
+          or using bio-mimicry and bio innovation including for our kosmos suit ( space suit ) we call as Stillsuit... 
+          or hollowing out suitable asteroids so that humans can use them as self-sufficient and 
+          self-propelled asteroid cities we call as Zarra-C, 
           which can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto. 
           Such things.
         </p>
         <p>
-          Techno-socially, our systems will use simplified engineering, gentleness, beauty, circular production, 
+          Our radical techno-social approaches are simplified engineering, gentleness, beauty, circular production, 
           decentralized production, easy manufacture in massive numbers anywhere on Earth and anywhere in the kosmos, 
-          the Worker Cooperative way to socially organize humans in the kosmos.
-        </p>
-        <p>
-          Also techno-socially, our systems will have natural values like abolishing feudalism, tax ( including money ),
-          profit, class system, competition, tribalism and personal vehicles.
+          the Worker Cooperative way to socially organize humans in the kosmos, and our systems having natural values like 
+          abolishing feudalism, tax ( including money ), profit, class system, competition, tribalism and personal vehicles.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          We present the way towards a unified human utopia spread across the timeless and infinite kosmos.
+          We present the simple ways towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
