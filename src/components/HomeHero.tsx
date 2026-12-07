@@ -21,7 +21,7 @@ export default function HomeHero() {
       >
         <img
           src={heroImage}
-          alt="Concept art of an outpost on a moon, representing Alef Research's vision for a future beyond Earth"
+          alt="Concept art of the outer structures on Alef Research's hollowed-asteroid cities"
           className="w-full h-auto object-cover"
           loading="eager"
         />
@@ -34,32 +34,32 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are designing all necessary techno-social systems required to take potentially any human to the kosmos 
-          ( space ) in a harmonious and safe way, and for them to live harmoniously in the kosmos within our 
-          self-sufficient and self-propelled hollowed-asteroid cities called Zarra-C, and travel wherever these asteroid cities
-          can be made to go, whether towards the Sun or beyond Pluto.
+          We are re-building most human techno-social systems from scratch and our approaches look beyond what is, 
+          to what can be, what should be.
+        </p>
+        <p>
+          Technologically, we are removing the need for electricity to power machines... 
+          and we are creating new sciences like our wearable computer driven by sound... 
+          or use old sciences like airships to ascend and descend worlds... 
+          or new sciences like bio-mimicry and bio innovation... 
+          or new sciences like living in self-sufficient and self-propelled asteroid cities 
+          which can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto. 
+          Many such things.
+        </p>
+        <p>
+          Techno-socially, our systems will use simplified engineering, gentleness, beauty, circular production, 
+          decentralized production, easy manufacture in massive numbers anywhere on Earth and anywhere in the kosmos, 
+          the Worker Cooperative way to socially organize humans in the kosmos.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
         </p>
         <p>
-          Our techno-social systems combine a clean slate approach, re-think energy where electricty is not required, 
-          where all techno systems have simplified engineering, have safety, use biological innovation and bio-mimicry,
-          circular production, timeless design, gentleness, beauty...
+          Also techno-socially, our systems will have natural values like abolishing feudalism, tax ( including money ),
+          profit, class system, competition, tribalism and personal vehicles.
         </p>
-        <p>
-          ...and are easily buildable in decentralized way in massive numbers anywhere on Earth and anywhere in the kosmos...
-        </p>
-        <p>
-          ...and have natural values including by abolishing feudalism, tax ( including money ), profit, class system,
-          competition, tribalism and personal vehicles.
-        </p>
-        <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
-        </p>
-        <p>
-          Our techno-social systems show that beyond what is, is what can be, what should be, 
-          towards a unified human utopia spread across the timeless and infinite kosmos.
+         <p>
+          We present the way towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
