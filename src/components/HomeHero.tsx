@@ -34,7 +34,7 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are re-building most human techno-social systems from scratch and our approaches look beyond what is, 
+          We are re-building most human techno-social systems from scratch. Our approaches look beyond what is, 
           to what can be, what should be.
         </p>
         <p>
