@@ -41,7 +41,7 @@ export default function HomeHero() {
           without these humans ever needing a single rupee or be of privileged classes.
         </p>
         <p>
-          These kosmik traveling cities will be arranged along pan-human, equality-based, 
+          These kosmos-traveling cities will be arranged along pan-human, equality-based, 
           socialist and other natural thinking where these humans, these kosmonauts, 
           are liberated from the traditional, needless thinking from their Earthen past... 
           the Earth which is now full of oppression, feudalism, capitalism, 
@@ -64,14 +64,12 @@ export default function HomeHero() {
         <p>
           Our radical techno ideas include designing machines none of which 
           require electricity, like our wearable computer called Dune Buk 
-          which is largely driven by sound... or using simple old ideas like 
-          using airship method to ascend and descend worlds, 
-          and this airship of ours we call Zarra-A... or using biological elements
-          in our systems like in our kosmos suit ( space suit ) called Stillsuit... 
-          or our Zarra-C asteroid cities which are suitable asteroids converted into 
-          comfortable, beautiful, self-sufficient and self-propelled underground human cities 
-          where these asteroids can travel anywhere in the kosmos,
-          whether towards the Sun or beyond Pluto.
+          which is largely driven by sound... or simple and elegant old ideas like 
+          airship method to ascend and descend worlds, and this airship of ours we call Zarra-A... 
+          or using biological elements in our systems like in our kosmos suit ( space suit ) called Stillsuit... 
+          or our robot cats called Moggy... or our Zarra-C asteroid cities which are suitable asteroids 
+          converted into comfortable, beautiful, self-sufficient and self-propelled underground human cities 
+          where these asteroids can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
