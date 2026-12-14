@@ -34,7 +34,7 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are the only company on Earth building the techno-social systems 
+          We are the only company on Earth designing the techno-social systems 
           to enable any humans from any Earthen society to be able to get to 
           the kosmos ( space ) safely in mass numbers and live in the kosmos in comfortable, 
           self-sufficient and self-propelled kosmik cities, 
