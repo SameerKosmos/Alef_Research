@@ -55,7 +55,7 @@ export default function HomeHero() {
         </p>
         <p>
           To build towards a pan-human utopia in the kosmos, we of Alef Research 
-          are using simple and radical techno-social ideas... some ideas old, some ideas of others 
+          are using simple, radical techno-social ideas... some ideas old, some ideas of others 
           in the now and some our ideas.
         </p>
         <p>
@@ -68,8 +68,8 @@ export default function HomeHero() {
           airship method to ascend and descend worlds, and this airship of ours we call Zarra-A... 
           or using biological elements in our systems like in our kosmos suit ( space suit ) called Zarlibaas... 
           or beautiful, anti-fashion ideas like our robot cats called Moggy... 
-          or our Zarra-C asteroid cities which are suitable asteroids converted into comfortable, beautiful, 
-          self-sufficient and self-propelled underground human cities where these asteroids can travel 
+          or our Zarra-C asteroid cities which are suitable asteroids reasonably hollowed out and converted into comfortable, 
+          beautiful, self-sufficient and self-propelled underground human cities whose containing asteroids can travel 
           anywhere in the kosmos, whether towards the Sun or beyond Pluto.
         </p>
         <p>
