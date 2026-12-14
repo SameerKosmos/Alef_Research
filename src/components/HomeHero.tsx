@@ -46,8 +46,8 @@ export default function HomeHero() {
           are liberated from the traditional, needless thinking from their Earthen past... 
           the Earth which is now full of oppression, feudalism, capitalism, 
           superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
-          divisive tribalisms of various kinds including the invisible, artificial 
-          national borders which cannot be seen from Earth orbit let alone from Pluto.
+          divisive tribalisms including the invisible, artificial national borders 
+          which cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
