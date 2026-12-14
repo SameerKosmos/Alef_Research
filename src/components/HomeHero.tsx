@@ -34,21 +34,28 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are designing all techno-social systems required for humans to 
-          reach the kosmos ( space ) and live and travel in the kosmos, 
-          in a simple, natural, intellectual, democratic and harmonious way.
+          We are the only company on Earth building the techno-social systems 
+          to enable any humans from any Earthen society to be able to get to 
+          the kosmos safely in mass numbers and live in the kosmos in comfortable, 
+          self-sufficient and self-propelled kosmik cities, 
+          without these humans ever needing a single rupee or be of privileged classes.
         </p>
         <p>
-          We are the only company on Earth with the design capability and
-          the social ideology to enable any human from any Earthen society and
-          every human society to be able to get to the kosmos in mass numbers and 
-          live in the kosmos in mass numbers, without that human spending 
-          a single rupee or be of privileged classes.
+          These kosmik traveling cities will be arranged along pan-human, equality-based, 
+          socialist and other natural thinking where these humans, these kosmonauts, 
+          are not burdened by the traditional and needless thinking of their Earthen past... 
+          the Earth which is now full of oppressions, feudalism, capitalism, 
+          superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
+          the tribalisms of various kinds including the invisible and artificial 
+          national borders which cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
-          Towards this we are re-building all human techno-social systems 
-          using simple ideas... some ideas old, some ideas of others in the now 
-          and some our ideas.
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+        </p>
+        <p>
+          We of Alef Research are designing this pan-human utopia in the kosmos 
+          using simple techno-social ideas... some ideas old, some ideas of others 
+          in the now and some our ideas.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -61,24 +68,8 @@ export default function HomeHero() {
           and this airship of ours we call Zarra-A... or using biological elements
           in our systems like in our kosmos suit ( space suit ) called 
           Stillsuit... or other radical ideas like converting suitable asteroids
-          into self-sufficient and self-propelled underground human cities 
+          into comfortable, self-sufficient and self-propelled underground human cities 
           we call as Zarra-C, which can travel anywhere in the kosmos.
-        </p>
-        <p>
-          Such radical things are actually required for settlement of the kosmos
-          rather than the non-imaginative traditional space industry of now 
-          which cannot practically take more than three or four humans beyond 
-          the Moon.
-        </p>
-        <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
-        </p>
-        <p>
-          Our company's techno systems will be defined by simplified engineering,
-          gentleness, realness, beauty, circular production, 
-          bio-mimicry, biological innovation, decentralized production and
-          in this way will be producible in massive numbers anywhere on Earth and 
-          anywhere in the kosmos. 
         </p>
         <p>
           Our radical social systems for the kosmos include 
@@ -91,11 +82,31 @@ export default function HomeHero() {
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
+          Such radical things are actually required for settlement of the kosmos
+          rather than the non-imaginative and anti-human traditional space industry of now 
+          which cannot practically take more than three or four humans beyond 
+          the Moon, and even these four traveling in idiotic, unsafe Tall Rockets 
+          and even these four divided by class system with a "Commander" lording over the other three.
+        </p>
+        <p>
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+        </p>
+        <p>
+          Our company's techno systems will be guidied by our socialist thinking and 
+          thus will have simplified engineering, gentleness, realness, beauty, circular production, 
+          bio-mimicry, biological innovation, decentralized production and
+          in this way will be producible in massive numbers anywhere on Earth and 
+          anywhere in the kosmos. 
+        </p>
+        <p>
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+        </p>
+        <p>
           We do not participate in the anti-human, anti-natural, dystopian and 
           presently fashionable "Space economy".
         </p>
         <p>
-          We are designing the simple ways towards a unified human utopia 
+          These are the simple ways towards a unified human utopia 
           spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
