@@ -34,11 +34,11 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are the only company on Earth designing the techno-social systems 
+          We are the only company on Earth designing all the techno-social systems 
           to enable any humans from any Earthen society to be able to get to 
           the kosmos ( space ) safely in mass numbers and live in the kosmos in comfortable, 
           beautiful, democratic, self-sufficient and self-propelled kosmik cities, 
-          without these humans ever needing a single rupee or be of privileged classes.
+          without these humans ever needing a single rupee.
         </p>
         <p>
           These kosmos-traveling cities will be arranged along pan-human, equality-based, 
@@ -47,7 +47,7 @@ export default function HomeHero() {
           the Earth which is now full of oppression, feudalism, capitalism, 
           superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
           divisive tribalisms including the invisible, artificial national borders 
-          which are not known to the winds, to the plants, to the birds and the beasts and 
+          which are not known to the winds, to the plants, to the birds, to the cats and 
           cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
@@ -66,10 +66,11 @@ export default function HomeHero() {
           require electricity, like our wearable computer called Dune Buk 
           which is largely driven by sound... or simple and elegant old ideas like 
           airship method to ascend and descend worlds, and this airship of ours we call Zarra-A... 
-          or using biological elements in our systems like in our kosmos suit ( space suit ) called Stillsuit... 
-          or our robot cats called Moggy... or our Zarra-C asteroid cities which are suitable asteroids 
-          converted into comfortable, beautiful, self-sufficient and self-propelled underground human cities 
-          where these asteroids can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto.
+          or using biological elements in our systems like in our kosmos suit ( space suit ) called Zarlibaas... 
+          or beautiful, anti-fashion ideas like our robot cats called Moggy... 
+          or our Zarra-C asteroid cities which are suitable asteroids converted into comfortable, beautiful, 
+          self-sufficient and self-propelled underground human cities where these asteroids can travel 
+          anywhere in the kosmos, whether towards the Sun or beyond Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -93,7 +94,7 @@ export default function HomeHero() {
           and even these four humans traveling less for the purpose of being humble learners in the kosmos 
           and more as willing slaves towards building the now fashionable, stupid, feudalist, anti-natural 
           "Space economy" where monetary value is applied for natural kosmik objects so that five humans 
-          among a present human population of eight billion, can become "Space trillionaires"... LOL.
+          can become "Space trillionaires" who keep billions of other humans in slavery and artificial poverty... LOL.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
