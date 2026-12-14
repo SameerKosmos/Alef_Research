@@ -93,8 +93,9 @@ export default function HomeHero() {
           and even these four humans divided by class system with a "Ship Commander" lording over the other three 
           and even these four humans traveling less for the purpose of being humble learners in the kosmos 
           and more as willing slaves towards building the now fashionable, stupid, feudalist, anti-natural 
-          "Space economy" where monetary value is applied for natural kosmik objects so that five humans 
-          can become "Space trillionaires" who keep billions of other humans in slavery and artificial poverty... LOL.
+          "Space economy" where monetary value is applied for natural kosmik objects like asteroids and 
+          to other natural things like even breathing-air in space suits, so that five humans can become 
+          "Space trillionaires" who keep billions of other humans in multi-generational slavery... LOL.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
