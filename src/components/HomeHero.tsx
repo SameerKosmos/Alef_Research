@@ -47,7 +47,8 @@ export default function HomeHero() {
           the Earth which is now full of oppression, feudalism, capitalism, 
           superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
           divisive tribalisms including the invisible, artificial national borders 
-          which cannot be seen from Earth orbit let alone from Pluto.
+          which are not known to the winds, to the plants, to the birds and the beasts and 
+          cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
