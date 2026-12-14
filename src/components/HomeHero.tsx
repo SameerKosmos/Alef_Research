@@ -37,26 +37,28 @@ export default function HomeHero() {
           We are the only company on Earth designing all the techno-social systems 
           to enable any humans from any Earthen society to be able to get to 
           the kosmos ( space ) safely in mass numbers and live in the kosmos in comfortable, 
-          beautiful, democratic, self-sufficient and self-propelled kosmik cities, 
-          without these humans ever needing a single rupee.
+          beautiful, democratic, self-sufficient and self-propelled kosmos-traveling cities, 
+          without these humans, these kosmonauts, ever needing a single rupee.
         </p>
         <p>
-          These kosmos-traveling cities will be arranged along pan-human, equality-based, 
-          socialist and other natural thinking where these humans, these kosmonauts, 
-          are liberated from the traditional, needless thinking from their Earthen past... 
-          the Earth which is now full of oppression, feudalism, capitalism, 
+          The kosmonauts who use our techno systems to travel to the kosmos and live in the kosmos 
+          will live under the revolutionary slogan "Advance by Liberty, Equality, Fraternity" 
+          which forms our company name Alef.
+        </p>
+        <p>
+          These kosmonauts will be thus liberated from the traditional, needless thinking 
+          from their Earthen past... the Earth which is now full of oppression, feudalism, capitalism, 
           superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
           divisive tribalisms including the invisible, artificial national borders 
-          which are not known to the winds, to the plants, to the birds, to the cats and 
-          cannot be seen from Earth orbit let alone from Pluto.
+          which in reality are not known to the winds, to the plants, to the birds, to the cats,
+          to the music and cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          To build towards a pan-human utopia in the kosmos, we of Alef Research 
-          are using simple, radical techno-social ideas... some ideas old, some ideas of others 
-          in the now and some our ideas.
+          To build towards a pan-human utopia in the kosmos, Alef Research uses simple, radical techno-social ideas... 
+          some ideas old, some ideas of others in the now and some our ideas.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -67,7 +69,6 @@ export default function HomeHero() {
           which is largely driven by sound... or simple and elegant old ideas like 
           airship method to ascend and descend worlds, and this airship of ours we call Zarra-A... 
           or using biological elements in our systems like in our kosmos suit ( space suit ) called Zarlibaas... 
-          or beautiful, anti-fashion ideas like our robot cats called Moggy... 
           or our Zarra-C asteroid cities which are suitable asteroids reasonably hollowed out and converted into comfortable, 
           beautiful, self-sufficient and self-propelled underground human cities whose containing asteroids can travel 
           anywhere in the kosmos, whether towards the Sun or beyond Pluto.
