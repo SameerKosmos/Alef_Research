@@ -68,9 +68,9 @@ export default function HomeHero() {
           using airship method to ascend and descend worlds, 
           and this airship of ours we call Zarra-A... or using biological elements
           in our systems like in our kosmos suit ( space suit ) called Stillsuit... 
-          or our Zarra-C asteroid cities where we convert suitable asteroids 
-          into comfortable, beautiful, self-sufficient and self-propelled underground 
-          human cities where these asteroids can travel anywhere in the kosmos,
+          or our Zarra-C asteroid cities which are suitable asteroids converted into 
+          comfortable, beautiful, self-sufficient and self-propelled underground human cities 
+          where these asteroids can travel anywhere in the kosmos,
           whether towards the Sun or beyond Pluto.
         </p>
         <p>
@@ -87,14 +87,15 @@ export default function HomeHero() {
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          Such radical things are actually required for human settlement of the kosmos
+          Such radical and simple things are actually required for human settlement of the kosmos
           rather than the non-imaginative, impractical and anti-human 
           traditional space industry of now which cannot take more than three or four humans beyond 
           the Moon, and even these four humans traveling in idiotic, uncomfortable, unsafe Tall Rockets 
-          and even these four humans divided by class system with a "Commander" lording over the other three 
+          and even these four humans divided by class system with a "Ship Commander" lording over the other three 
           and even these four humans traveling less for the purpose of being humble learners in the kosmos 
-          and more for building towards the now fashionable, stupid, feudalist, anti-natural 
-          "Space economy".
+          and more as willing slaves towards building the now fashionable, stupid, feudalist, anti-natural 
+          "Space economy" where monetary value is applied for natural kosmik objects so that five humans 
+          among a present human population of eight billion, can become "Space trillionaires"... LOL.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -105,7 +106,7 @@ export default function HomeHero() {
           gentleness, realness, beauty, circular production, bio-mimicry, biological innovation, 
           decentralized production and in this way will be producible 
           in massive numbers anywhere on Earth by Earthen national governments... 
-          and later during human living in the kosmos using our methods, 
+          and later during humans living in the kosmos using our methods, 
           our techno systems will be producible in massive numbers anywhere in the kosmos.
         </p>
         <p>
