@@ -112,9 +112,9 @@ export default function HomeHero() {
         </p>
         <p>
           We Alef Research are a non-profit company, internally arranged as
-          an equality-based Worker Cooperative and we looking for simple, humanist 
-          and ambitious co-workers and investors who want to join us in building 
-          a unified human utopia spread across the timeless and infinite kosmos.
+          an equality-based Worker Cooperative and we looking for simple, humanist, 
+          intellectual and very ambitious co-workers and investors who want to join us 
+          in building a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
