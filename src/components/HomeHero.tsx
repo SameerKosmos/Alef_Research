@@ -50,7 +50,7 @@ export default function HomeHero() {
           national borders which cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
           To build towards a pan-human utopia in the kosmos, we of Alef Research 
@@ -58,7 +58,7 @@ export default function HomeHero() {
           in the now and some our ideas.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
           Our radical techno ideas include designing machines none of which 
@@ -73,7 +73,7 @@ export default function HomeHero() {
           whether towards the Sun or beyond Pluto.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
           Our radical social systems for the kosmos include 
@@ -83,38 +83,40 @@ export default function HomeHero() {
           competition, tribalism and personal vehicles.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          Such radical things are actually required for settlement of the kosmos
-          rather than the non-imaginative, anti-human and impractical 
+          Such radical things are actually required for human settlement of the kosmos
+          rather than the non-imaginative, impractical and anti-human 
           traditional space industry of now which cannot take more than three or four humans beyond 
-          the Moon, and even these four traveling in idiotic, uncomfortable, unsafe Tall Rockets 
-          and even these four divided by class system with a "Commander" lording over the other three 
-          and even these four traveling less for the purpose of being humble learners in the kosmos 
-          but more for building towards the now fashionable, stupid, feudalist, anti-natural 
+          the Moon, and even these four humans traveling in idiotic, uncomfortable, unsafe Tall Rockets 
+          and even these four humans divided by class system with a "Commander" lording over the other three 
+          and even these four humans traveling less for the purpose of being humble learners in the kosmos 
+          and more for building towards the now fashionable, stupid, feudalist, anti-natural 
           "Space economy".
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          Because our company's techno systems will be guided by socialist thinking, 
-          our techno systems will have simplified engineering, gentleness, realness, 
-          beauty, circular production, bio-mimicry, biological innovation, 
+          Because our company's techno systems will be guided by socialist thinking and
+          its associated respect for Nature, our techno systems will have simplified engineering, 
+          gentleness, realness, beauty, circular production, bio-mimicry, biological innovation, 
           decentralized production and in this way will be producible 
           in massive numbers anywhere on Earth by Earthen national governments... 
           and later during human living in the kosmos using our methods, 
           our techno systems will be producible in massive numbers anywhere in the kosmos.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          We Alef Research are a non-profit company, internally arranged as
-          an equality-based Worker Cooperative and we looking for simple, humanist, 
-          intellectual and very ambitious co-workers and investors who want to join us 
-          in building a unified human utopia spread across the timeless and infinite kosmos.
+          We Alef Research are a non-profit, very non-corporate company, 
+          internally arranged as an equality-based Worker Cooperative and 
+          we are looking for simple, humanist, intellectual and very ambitious 
+          co-workers and investors who want to join us in building 
+          humanity's necessary future as a unified human utopia spread across 
+          the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
