@@ -37,16 +37,16 @@ export default function HomeHero() {
           We are the only company on Earth designing the techno-social systems 
           to enable any humans from any Earthen society to be able to get to 
           the kosmos ( space ) safely in mass numbers and live in the kosmos in comfortable, 
-          self-sufficient and self-propelled kosmik cities, 
+          beautiful, democratic, self-sufficient and self-propelled kosmik cities, 
           without these humans ever needing a single rupee or be of privileged classes.
         </p>
         <p>
           These kosmik traveling cities will be arranged along pan-human, equality-based, 
           socialist and other natural thinking where these humans, these kosmonauts, 
-          are liberated from the traditional and needless thinking of their Earthen past... 
+          are liberated from the traditional, needless thinking from their Earthen past... 
           the Earth which is now full of oppression, feudalism, capitalism, 
           superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
-          the divisive tribalisms of various kinds including the invisible and artificial 
+          divisive tribalisms of various kinds including the invisible, artificial 
           national borders which cannot be seen from Earth orbit let alone from Pluto.
         </p>
         <p>
@@ -54,20 +54,20 @@ export default function HomeHero() {
         </p>
         <p>
           To build towards a pan-human utopia in the kosmos, we of Alef Research 
-          are using simple techno-social ideas... some ideas old, some ideas of others 
+          are using simple and radical techno-social ideas... some ideas old, some ideas of others 
           in the now and some our ideas.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          Our radical techno ideas include designing machines which don't require
-          electricity, like our wearable computer called Dune Buk 
+          Our radical techno ideas include designing machines none of which 
+          require electricity, like our wearable computer called Dune Buk 
           which is largely driven by sound... or using simple old ideas like 
           using airship method to ascend and descend worlds, 
           and this airship of ours we call Zarra-A... or using biological elements
-          in our systems like in our kosmos suit ( space suit ) called 
-          Stillsuit... or our Zarra-C asteroid cities where we convert suitable asteroids 
+          in our systems like in our kosmos suit ( space suit ) called Stillsuit... 
+          or our Zarra-C asteroid cities where we convert suitable asteroids 
           into comfortable, beautiful, self-sufficient and self-propelled underground 
           human cities where these asteroids can travel anywhere in the kosmos,
           whether towards the Sun or beyond Pluto.
@@ -92,7 +92,8 @@ export default function HomeHero() {
           the Moon, and even these four traveling in idiotic, uncomfortable, unsafe Tall Rockets 
           and even these four divided by class system with a "Commander" lording over the other three 
           and even these four traveling less for the purpose of being humble learners in the kosmos 
-          but more for building towards the stupid, anti-human, anti-natural "Space economy".
+          but more for building towards the now fashionable, stupid, feudalist, anti-natural 
+          "Space economy".
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -103,15 +104,17 @@ export default function HomeHero() {
           beauty, circular production, bio-mimicry, biological innovation, 
           decentralized production and in this way will be producible 
           in massive numbers anywhere on Earth by Earthen national governments... 
-          and later during human living in the kosmos, 
+          and later during human living in the kosmos using our methods, 
           our techno systems will be producible in massive numbers anywhere in the kosmos.
         </p>
         <p>
           {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          These are the simple ways towards a unified human utopia 
-          spread across the timeless and infinite kosmos.
+          We Alef Research are a non-profit company, internally arranged as
+          an equality-based Worker Cooperative and we looking for simple, humanist 
+          and ambitious co-workers and investors who want to join us in building 
+          a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
