@@ -51,7 +51,7 @@ export default function HomeHero() {
           superstitions, class structures, conflicts, disharmony, anti-natural'ness and 
           divisive tribalisms including the invisible, artificial national borders 
           which in reality are not known to the winds, to the plants, to the birds, to the cats,
-          to the music and cannot be seen from Earth orbit let alone from Pluto.
+          to music and cannot be seen from the space stations in Earth orbit let alone from Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -64,12 +64,12 @@ export default function HomeHero() {
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          Our radical techno ideas include designing machines none of which 
-          require electricity, like our wearable computer called Dune Buk 
-          which is largely driven by sound... or simple and elegant old ideas like 
-          airship method to ascend and descend worlds, and this airship of ours we call Zarra-A... 
-          or using biological elements in our systems like in our kosmos suit ( space suit ) called Zarlibaas... 
-          or our Zarra-C asteroid cities which are suitable asteroids reasonably hollowed out and converted into comfortable, 
+          Our radical techno ideas in design include not using electricity to run any machine, 
+          like our wearable computer called Dune Buk which is largely driven by sound... 
+          or simple and elegant old ideas like airship method to ascend and descend worlds, 
+          and this airship of ours we call Zarra-A... or using biological elements in our systems 
+          like in our kosmos suit ( space suit ) called Zarlibaas... or our Zarra-C asteroid cities 
+          which are suitable asteroids reasonably hollowed out and converted into comfortable, 
           beautiful, self-sufficient and self-propelled underground human cities whose containing asteroids can travel 
           anywhere in the kosmos, whether towards the Sun or beyond Pluto.
         </p>
@@ -88,9 +88,9 @@ export default function HomeHero() {
         </p>
         <p>
           Such radical and simple things are actually required for human settlement of the kosmos
-          rather than the non-imaginative, impractical and anti-human 
-          traditional space industry of now which cannot take more than three or four humans beyond 
-          the Moon, and even these four humans traveling in idiotic, uncomfortable, unsafe Tall Rockets 
+          rather than the non-imaginative, impractical and anti-human traditional space industry of now 
+          which cannot take more than three or four humans beyond the Moon, 
+          and even these four humans traveling in idiotic, uncomfortable, unsafe Tall Rockets 
           and even these four humans divided by class system with a "Ship Commander" lording over the other three 
           and even these four humans traveling less for the purpose of being humble learners in the kosmos 
           and more as willing slaves towards building the now fashionable, stupid, feudalist, anti-natural 
