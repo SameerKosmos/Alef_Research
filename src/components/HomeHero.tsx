@@ -68,7 +68,7 @@ export default function HomeHero() {
           like our wearable computer called Dune Buk which is largely driven by sound... 
           or simple and elegant old ideas like airship method to ascend and descend worlds, 
           and this airship of ours we call Zarra-A... or using biological elements in our systems 
-          like in our kosmos suit ( space suit ) called Zarlibaas... or our Zarra-C asteroid cities 
+          like in our kosmos suit ( space suit ) called Zarli... or our Zarra-C asteroid cities 
           which are suitable asteroids reasonably hollowed out and converted into comfortable, 
           beautiful, self-sufficient and self-propelled underground human cities whose containing asteroids can travel 
           anywhere in the kosmos, whether towards the Sun or beyond Pluto.
