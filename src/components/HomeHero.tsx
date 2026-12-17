@@ -45,9 +45,9 @@ export default function HomeHero() {
           the Earth which is now full of oppression, feudalism, capitalism, superstitions, class structures, 
           conflicts, disharmony, anti-natural'ness and divisive tribalisms 
           including the invisible, artificial national borders 
-          which in reality are not known to the winds, to the plants, to the birds, to the cats,
-          to music and cannot be seen from just 400 kilometers up in the space stations in Earth orbit 
-          let alone from very very distant Pluto.
+          which in reality are not known to the winds, to the plants, to the cats,
+          to music, to progressive ideas and cannot be seen from just 400 kilometers up 
+          in the space stations in Earth orbit let alone from very very distant Pluto.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -64,13 +64,10 @@ export default function HomeHero() {
           like our wearable computer called Dune Buk which is largely driven by sound... 
           or simple and elegant old ideas like airship method to ascend and descend worlds, 
           and this airship of ours we call Zarra-A... or using biological elements in our systems 
-          like in our kosmos suit ( space suit ) called Zarli. Such things.
+          like in our kosmos suit ( space suit ) called Zarli. Many such things.
         </p>
         <p>
-          {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
-        </p>
-        <p>
-          Our radical techno-social systems for the kosmos include 
+          Our radical social systems for the kosmos include 
           the equality-based Worker Cooperative way to socially organize
           humans in the kosmos and forwarding of other natural values like
           abolishing feudalism, tax ( including money ), profit, class system,
