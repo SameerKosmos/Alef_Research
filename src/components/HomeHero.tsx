@@ -64,7 +64,7 @@ export default function HomeHero() {
           like our wearable computer called Dune Buk which is largely driven by sound... 
           or simple and elegant old ideas like airship method to ascend and descend worlds, 
           and this airship of ours we call Zarra-A... or using biological elements in our systems 
-          like in our kosmos suit ( space suit ) called Zarli. Many such things.
+          like in our kosmos suit ( space suit ) called Zarli. Such things.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
