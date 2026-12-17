@@ -996,11 +996,10 @@ export const socialsystemContent: ChapterSection[] = [
     { type: "p", text: `Example, it is said that the octopus and squid in Earth's seas are not from Earth but from the kosmos, their eggs carried within ice rocks and then released on Earth when the ice rocks fell into the seas here. [This is a good read about this topic on Padi.com website](https://blog.padi.com/facts-about-octopuses-that-prove-theyre-aliens/).` },
     { type: "p", text: `And who knows, we may find that cats are indeed aliens as goes the internet legend, LOL.` },
     { type: "p", text: `The below sentences were realized in our convo with Don Michael Feeney who we mention above :` },
-    { type: "p", text: `Ultimately, all life forms in the kosmos came from star dust so we must necessarily have a kosmik consciousness and not an automatic us-against-them attitude against life forms, including humans, whether on Earth or those we may meet beyond Earth, though of course subject to the consideration of their inherent-cruelty-based hostility to humans and human'ness as a whole.` },
-    { type: "p", text: `Three final things in this topic :` },
-    { type: "point", marker: `(a).`, text: `Nature is supreme and no human ardent belief in God and Devil will make that human superior to just a single star like the Sun. Humans are a mere speck in the kosmos. This simple idea we expressed in previous topics in this chapter.` },
-    { type: "point", marker: `(b).`, text: `Nature truly has some magic things like the phenomenon of Synchronicity which is very real but it is not known how it works even by the peepalz it has happened to multiple times.` },
-    { type: "point", marker: `(c).`, text: `Some people have a Destiny but it cannot be associated with any belief in the Divine.` }
+    { type: "point", marker: `(a).`, text: `Ultimately, all life forms in the kosmos came from star dust so we must necessarily have a kosmik consciousness and not an automatic us-against-them attitude against life forms, including humans, whether on Earth or those we may meet beyond Earth, though of course subject to the consideration of their inherent-cruelty-based hostility to humans and human'ness as a whole.` },
+    { type: "point", marker: `(b).`, text: `Nature is supreme and no human ardent belief in God and Devil will make that human superior to just a single star like the Sun. Humans are a mere speck in the kosmos. This simple idea we expressed in previous topics in this chapter.` },
+    { type: "point", marker: `(c).`, text: `Nature truly has some magic things like the phenomenon of Synchronicity which is very real but it is not known how it works even by the peepalz it has happened to multiple times.` },
+    { type: "point", marker: `(d).`, text: `Some people have a Destiny but it cannot be associated with any belief in the Divine.` }
   ]
   },
   {
