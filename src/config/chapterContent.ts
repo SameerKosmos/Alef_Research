@@ -270,7 +270,7 @@ export const technosystemsContent: ChapterSection[] = [
     { type: "p", text: `You wish to enjoy in this asteroid city for two months and at no point in your journeys to and fro this city, and your two month stay in this asteroid city, you wish to pay a single dollar because true democracy has arrived in this asteroid city through Alef Research's techno-social systems.` },
     { type: "p", text: `So all you do to get started on this journey and stay is, use your Dune Buk wearable computer designed by Alef Research, to register your name in the next trip of our-designed Zarra-A airship-type kosmos crafts which are due to go to this asteroid city ZC-S000-C000-NAlif stationed in Earth orbit. Your flight is due in four days.` },
     { type: "p", text: `The wait is done and your Zarra-A craft lands in your neighborhood park in your Earthen city at 10:00 AM and you board the craft and off it takes you on a hours-long journey to this asteroid city.` },
-    { type: "p", text: `Your Zarra-A descends towards the asteroid city and lands inside the main entrance of this city. You are already clothed in our-designed Zarli kosmos suit and you walk into this new kosmik city and you feel content and serene that you wanting to do this journey and experience this asteroid city, has been so easy, comfy and safe.` }
+    { type: "p", text: `Your Zarra-A descends towards the asteroid city and lands inside the main entrance of this city. You are already clothed in our-designed Zarra-L kosmos suit and you walk into this new kosmik city and you feel content and serene that you wanting to do this journey and experience this asteroid city, has been so easy, comfy and safe.` }
   ]
   },
   {
@@ -291,8 +291,8 @@ export const technosystemsContent: ChapterSection[] = [
   ]
   },
   {
-    id: `Zarli`,
-    heading: `08. A kosmos suit called Zarli`,
+    id: `Zarra-L`,
+    heading: `08. A kosmos suit called Zarra-L`,
     blocks: [
     { type: "p", text: `This kosmos suit will be a hardsuit to allow easy movement of the wearer and better safety, and it will have an exoskeleton. The suit will use bio-mimicry and biological elements to also allow for self-repair.` },
     { type: "p", text: `The suit system will include the helmet, shoes, breathing tanks ( oxygen-nitrogen mixture ), water system ( including drinking straws and water recovery from urine ) and temperature control. There will be provision for collecting defecation and rendering it non-toxic and non-smelly. The defecation system will include cleaning using disinfectant-having water.` },
@@ -313,7 +313,7 @@ export const technosystemsContent: ChapterSection[] = [
     { type: "point", marker: `(b).`, text: `Digging the ground.` },
     { type: "point", marker: `(c).`, text: `Climbing.` },
     { type: "point", marker: `(d).`, text: `When a person is partly incapacitated because of injury of limbs, back, neck etc and the exoskeleton will help the person not only in movement just after injury but also in healing.` },
-    { type: "p", text: `The name of this kosmos suit - Zarli - derives from two Urdu words : Zarra and Libaas... Zarra means a speck of dust or other things, and Libaas means dress. Zarli / Zarra Libaas means that humans even when wearing a protective suit in the kosmos, still means the humans are a speck in front of the kosmos, in the vastness of the supreme Nature.` }
+    { type: "p", text: `The name of this kosmos suit - Zarra-L - derives from two Urdu words : Zarra and Libaas... Zarra means a speck of dust or other things, and Libaas means dress. Zarra-L means that humans even when wearing a protective suit in the kosmos, still means the humans are a speck in front of the kosmos, in the vastness of the supreme Nature.` }
   ]
   },
   {
@@ -330,7 +330,7 @@ export const technosystemsContent: ChapterSection[] = [
     { type: "p", text: `We now explain the first type of the Moggy robot cat which is as transport mechanism for a single kosmonaut and also for general help. This type of the Moggy is called Moggy-S. "S" for "Single". This robot cat will be human transport mechanism for single humans primarily during the initial exploration of other worlds.` },
     { type: "p", text: `This is a large cat-like robot with four legs which can walk on rocky and sandy ground, walk on snow, walk on the surface of water, swim in water and fly in the air of any world having atmosphere, including Earth.` },
     { type: "p", text: `It will be able to carry either a single kosmonaut on its back or up to 90 kgs load tied to its back.` },
-    { type: "p", text: `The kosmonaut wearing our Zarli kosmos suit can ride on this robot like people ride horses and camels. The kosmonaut rider will also fly when seated on the seat. There will be a handle and straps to secure the rider.` },
+    { type: "p", text: `The kosmonaut wearing our Zarra-L kosmos suit can ride on this robot like people ride horses and camels. The kosmonaut rider will also fly when seated on the seat. There will be a handle and straps to secure the rider.` },
     { type: "p", text: `Its walk, swim and other movements will be as graceful, silent, quick and strong as a cat and this will involve replicating the bone structure, sensors, muscles, retractable nails, feet and computations of cats.` },
     { type: "p", text: `This robot will walk on ground using four legs, fly using bird-like wings and walk on the surface of water using a flotation mechanism attached to the legs.` },
     { type: "p", text: `This robot will be able to dig slope-wise into the soil or sand or ice or rock of Earth and other worlds like cats dig, and this robot will remove the dug material to the outside by carrying it in a container on the back. This Moggy will use its feet to do the digging, helped by the feet being able to hold metal tools or release biology to help in the digging.` },
