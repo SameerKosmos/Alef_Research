@@ -54,9 +54,12 @@ export default function HomeHero() {
         </p>
         <p>
           To build towards a pan-human utopia in the kosmos, 
-          requires social reconstruction and techno reconstruction among humanity.
+          requires social reconstruction and technological reconstruction among humanity.
           Toward this, Alef Research uses simple, radical techno-social ideas... 
           some ideas old, some ideas of others in the now and some our ideas.
+        </p>
+        <p>
+          In some ways we are creating new sciences.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
