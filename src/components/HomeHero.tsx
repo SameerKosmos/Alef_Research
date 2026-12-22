@@ -36,7 +36,7 @@ export default function HomeHero() {
         <p>
           We are the only company on Earth designing all the techno-social systems 
           to enable any humans from any Earthen society to get to the kosmos ( space ) safely 
-          in mass numbers and live in the kosmos in self-sufficient and 
+          in mass numbers and then live in the kosmos in self-sufficient and 
           self-propelled kosmos-traveling hollowed-asteroid cities which are comfortable, beautiful, pan-human, 
           democratic, harmonious... without these humans, these kosmonauts, ever needing a single rupee.
         </p>
